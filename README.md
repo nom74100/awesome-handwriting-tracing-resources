@@ -28,6 +28,7 @@ They can be useful for practicing names, spelling words, vocabulary, short sente
 |---|---|
 | [WriteAndTrace](https://writeandtrace.com/) | Online handwriting worksheet generator with name tracing, alphabet practice, cursive worksheets, number tracing, sight words, and sentence tracing. |
 | [Common Core Sheets](https://www.commoncoresheets.com/) | Worksheet resources covering cursive writing and other educational practice activities. |
+| [SkillXM 练学宝](https://skillxm.cn/) | Chinese primary-school practice site with printable Chinese character tracing sheets （田字格/米字格）, stroke-order and pinyin practice, plus maths worksheets; core tools free without registration, freemium for unlimited exports. |
 
 ## Alphabet & Letter Tracing
 
